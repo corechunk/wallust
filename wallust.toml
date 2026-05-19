@@ -1,0 +1,2 @@
+[templates]
+quickshell = { template = "quickshell/Colors.qml", target = "~/.config/quickshell/core/theme/Colors.qml" }
