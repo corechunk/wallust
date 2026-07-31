@@ -1,6 +1,6 @@
 <div align="center">
 
-# ❄️ corechunk / wallust
+# 🌈 corechunk / wallust
 ### *A High-Performance Wallust Template & Installer*
 
 ---
@@ -40,7 +40,7 @@ A clean and organized layout for easy navigation:
 ```bash
 .
 ├── .version                    # Current version of the config
-├── installer_dotfile_dots.sh   # The core management script
+├── installer_wallust_dots.sh   # The core management script
 ├── wallust.toml                # Main wallust configuration
 ├── templates/                  # Template directory
 │   └── quickshell/             # Quickshell-specific templates
@@ -57,8 +57,8 @@ To get started, clone the repository and run the installer:
 ```bash
 git clone https://github.com/corechunk/wallust.git
 cd wallust
-chmod +x installer_dotfile_dots.sh
-./installer_dotfile_dots.sh
+chmod +x installer_wallust_dots.sh
+./installer_wallust_dots.sh
 ```
 
 ### 🔨 Interactive Menu
@@ -76,11 +76,11 @@ For automation or silent deployments, the script supports several flags:
 
 | Command | Description |
 | :--- | :--- |
-| `./installer_dotfile_dots.sh backup+install+app` | Full setup: Install app, backup old config, install new one. |
-| `./installer_dotfile_dots.sh backup+install` | Backup existing config and install new configuration. |
-| `./installer_dotfile_dots.sh installForce` | Overwrite current config without backup. |
-| `./installer_dotfile_dots.sh backup` | Manually trigger a backup. |
-| `./installer_dotfile_dots.sh restore` | Restore from the latest backup. |
+| `./installer_wallust_dots.sh backup+install+app` | Full setup: Install app, backup old config, install new one. |
+| `./installer_wallust_dots.sh backup+install` | Backup existing config and install new configuration. |
+| `./installer_wallust_dots.sh installForce` | Overwrite current config without backup. |
+| `./installer_wallust_dots.sh backup` | Manually trigger a backup. |
+| `./installer_wallust_dots.sh restore` | Restore from the latest backup. |
 
 ### 🖼️ Applying a Wallpaper
 To generate colors from a wallpaper:
@@ -99,9 +99,16 @@ The installer uses a sophisticated left-to-right traversal algorithm to compare 
 
 <div align="center">
 
-### ❄️ Stay Chilly
+### 🖌️ color follows form
 Built with ❤️ by [netchunk](https://github.com/netchunk)
 
 [Back to Top](#-corechunk--wallust)
 
 </div>
+
+<!--
+Alternative footer vibes:
+- ⚡ sync the shades
+- 🖌️ painted by wallpapers
+-->
+
